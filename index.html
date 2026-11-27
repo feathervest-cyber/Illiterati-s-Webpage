@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Illiterati | Digital Creator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff00ff 0%, #8b008b 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 50px;
+            max-width: 700px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            animation: fadeIn 0.8s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        h1 {
+            color: #8b008b;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+        
+        .profile-image {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #ff00ff;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(139, 0, 139, 0.3);
+            transition: transform 0.3s ease;
+        }
+        
+        .profile-image:hover {
+            transform: scale(1.05) rotate(5deg);
+        }
+        
+        .description {
+            color: #444;
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+        
+        .description b {
+            color: #8b008b;
+        }
+        
+        .description i {
+            color: #ff00ff;
+            font-style: italic;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff00ff, #8b008b);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(139, 0, 139, 0.4);
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(139, 0, 139, 0.6);
+        }
+        
+        .btn:active {
+            transform: translateY(-1px);
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            .profile-image {
+                width: 200px;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to My Webpage :D</h1>
+        <p class="subtitle">Digital Creator & Designer</p>
+        
+        <img src="https://cdn.phototourl.com/anon/2026-11-27-ef749b84-63a8-420e-95a3-54a711ee8f5b.png" 
+             alt="Illiterati Profile" 
+             class="profile-image">
+        
+        <p class="description">
+            My name is <b>Illiterati</b> (AKA <b>Magenta Heartburst</b>). I do <i>logo editing, Heartburst animation and stuff!</i>
+        </p>
+        
+        <a href="https://www.mediafire.com/file/asdb7uhiu937vti/IlliteratiVocoder.dll/file" 
+           target="_blank" 
+           class="btn">
+            Download My OrangeVocoder Mod →
+        </a>
+    </div>
+</body>
+</html>
