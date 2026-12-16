@@ -178,6 +178,16 @@
             cursor: pointer;
             box-shadow: 0 4px 14px rgba(0,0,0,.18);
             z-index: 10;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .theme-toggle:hover {
+            background: #ffffff;
+            transform: translateY(-2px) scale(1.03);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+            border-color: rgba(255,255,255,0.9);
+        }
+        .theme-toggle:active {
+            transform: translateY(0) scale(0.98);
         }
         .theme-toggle:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 
